@@ -27,23 +27,6 @@ PRODUCT_COPY_FILES += \
     vendor/caosp/config/permissions/com.google.android.apps.dialer.call_recording_audio.features.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.google.android.apps.dialer.call_recording_audio.features.xml
 endif
 
-# Face Unlock
-TARGET_FACE_UNLOCK_SUPPORTED ?= $(TARGET_SUPPORTS_64_BIT_APPS)
-TARGET_PROVIDES_FACE_UNLOCK_HAL ?= false
-
-ifeq ($(TARGET_PROVIDES_FACE_UNLOCK_HAL),false)
-ifeq ($(TARGET_FACE_UNLOCK_SUPPORTED),true)
-PRODUCT_PACKAGES += \
-    ParanoidSense
-
-PRODUCT_SYSTEM_EXT_PROPERTIES += \
-    ro.face.sense_service=true
-
-PRODUCT_COPY_FILES += \
-    frameworks/native/data/etc/android.hardware.biometrics.face.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/android.hardware.biometrics.face.xml
-endif
-endif
-
 # GMS & Pixel apps
 include vendor/caosp/config/pixel.mk
 
@@ -56,9 +39,6 @@ PRODUCT_COPY_FILES += \
     vendor/caosp/prebuilt/common/etc/sysconfig/pixel_2016_exclusive.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/pixel_2016_exclusive.xml
 
 # Overlays
-PRODUCT_PACKAGE_OVERLAYS += \
-    vendor/caosp/overlay/common
-
 PRODUCT_PACKAGES += \
     FrameworkOverlayCaosp \
     GoogleDialerOverlayCaosp \
