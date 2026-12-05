@@ -1,5 +1,9 @@
 prebuilt_media {
     name: "bootanimation_caosp",
+    enabled: select(soong_config_variable("vendor_caosp", "use_caosp_bootanimation"), {
+        true: true,
+        default: false,
+    }),
     filename: "bootanimation.zip",
     product_specific: true,
     src: select(soong_config_variable("vendor_caosp", "bootanimation_res"), {

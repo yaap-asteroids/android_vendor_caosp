@@ -1,6 +1,8 @@
 # Clean lightweight CAOSP Pixel layer
 
 # Bootanimation
+ifneq ($(WITH_LINEAGE_BOOTANIMATION),true)
+$(call soong_config_set_bool,vendor_caosp,use_caosp_bootanimation,true)
 ifeq ($(strip $(TARGET_SCREEN_WIDTH)),)
     $(warning "TARGET_SCREEN_WIDTH is undefined, assuming 1080p")
 else
@@ -9,6 +11,7 @@ endif
 
 PRODUCT_PACKAGES += \
     bootanimation_caosp
+endif
 
 # Charger
 PRODUCT_PACKAGES += \
