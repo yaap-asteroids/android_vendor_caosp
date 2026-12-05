@@ -1,0 +1,84 @@
+Oh My Font collection provenance and font notices
+
+Collections assembled by Nông Thái Hoàng (nongthaihoang):
+https://gitlab.com/nongthaihoang/oh_my_font
+Release: Oh My Font [M3E] 2025.10.1901
+Revision: cbb70672a6861b8c6145ed126db0330ac9675949
+Archive: https://gitlab.com/nongthaihoang/oh_my_font/-/raw/cbb70672a6861b8c6145ed126db0330ac9675949/releases/OMF.zip
+Archive SHA-256: 66b3ad91384fc828772c6f7e11d9a1fa9a88af8443f024c1f9e5e3d8e79664de
+
+The archive's customize.sh contains an XZ tar payload after PAYLOAD:.
+The two files below are byte-identical copies from that payload, renamed
+for ROM packaging. No font tables or embedded notices were changed here.
+
+OMF-Regular.ttc <- fonts/Roboto-Regular.ttf
+SHA-256: f40dd259e3172fb6a22a7e080b3a7c62e381b77198692d33ec564b245ffb9e19
+  Index 0: .SFUI-Regular
+  Index 1: Roboto-Regular
+  Index 2: .NewYork-Regular
+  Index 3: .SFUIMono-Light
+  Index 4: CourierPrime-Regular
+  Index 5: CourierPrime-Bold
+
+OMF-Italic.ttc <- fonts/RobotoStatic-Regular.ttf
+SHA-256: becf4842802208075a9e0f574ce5d0dfde85cf46693c250b19f0a42f04bd12cb
+  Index 0: .SFUI-RegularItalic
+  Index 1: SFUIRounded-Regular (upright)
+  Index 2: .NewYork-RegularItalic
+  Index 3: .SFUIMono-LightItalic
+  Index 4: CourierPrime-Italic
+  Index 5: CourierPrime-BoldItalic
+
+Courier Prime
+-------------
+Copyright 2015 The Courier Prime Project Authors (https://github.com/quoteunquoteapps/CourierPrime).
+Design: Alan Dague-Greene, Quote-Unquote Apps (embedded designer credits).
+The embedded license is SIL Open Font License, Version 1.1.
+The full copyright notice and license are in LICENSE-CourierPrime-OFL-1.1.txt.
+License source: https://github.com/quoteunquoteapps/CourierPrime/blob/7fd585a2dd4c1612c79b3308e300923d1c13df93/OFL.txt
+Only trailing whitespace and the final newline were normalized in that text.
+
+Roboto (OMF-Regular.ttc index 1)
+------------------------------
+Copyright 2011 Google Inc. All Rights Reserved.
+Design: Christian Robertson (embedded designer credit).
+Embedded notice: Licensed under the Apache License, Version 2.0
+Embedded license URL: http://www.apache.org/licenses/LICENSE-2.0
+The full license is in LICENSE-Apache-2.0.txt, copied verbatim from:
+https://github.com/googlefonts/roboto-2/blob/38062f4b4a0be4346d07a928408da21602545e9e/LICENSE
+This is the license-text source, not a claim of an exact Roboto font revision.
+
+Apple faces: retained embedded notices
+-------------------------------------
+The following text comes from the font name tables. The OFL and Apache
+licenses above apply to their respective faces; they do not license these
+Apple faces. No additional permission or license is asserted here.
+Embedded manufacturer/designer: Apple Inc.
+Embedded source URL: http://www.apple.com/
+Oh My Font identifies SF Pro, New York, and SF Mono in its README:
+https://gitlab.com/nongthaihoang/oh_my_font/-/blob/cbb70672a6861b8c6145ed126db0330ac9675949/README.md
+
+SF Pro upright and italic copyright:
+© 2015-2024 Apple Inc. All rights reserved.
+SF Pro Rounded copyright:
+© 2015-2023 Apple Inc. All rights reserved.
+SF Pro upright and italic embedded license notice:
+Copyright © 2015-2024 Apple Inc. All rights reserved. Your use of the San Francisco font is subject to the terms of the applicable OS Software License Agreement.
+SF Pro Rounded embedded license notice:
+Copyright © 2015-2023 Apple Inc. All rights reserved. Your use of the San Francisco font is subject to the terms of the applicable OS Software License Agreement.
+
+New York upright copyright:
+© 2017-2024 Apple Inc. All rights reserved.
+New York italic copyright:
+© 2017-2021 Apple Inc. All rights reserved.
+New York upright and italic embedded license notice:
+Copyright © 2017-2020 Apple Inc. All rights reserved. Your use of the New York font is subject to the terms of the applicable macOS/iOS/tvOS/watchOS Software License Agreement.
+
+SF Mono upright and italic copyright:
+Copyright (c) 2016-2019 Apple Inc. All rights reserved.
+SF Mono upright and italic embedded license notice:
+This .SF UI Mono Font (the “Apple Font”) is licensed to you by Apple Inc. (“Apple”) in consideration of your agreement to the following terms. If you do not agree with these terms, do not use the Apple Font.
+
+You may use the Apple Font solely in conjunction with Apple-branded applications, including, but not limited to, Xcode, Terminal.app and Console.app. You may not embed or use the Apple Font in or with any other software applications or programs or other products and you may not use the Apple Font to create, develop, display or otherwise distribute any content, documentation, artwork or any other work product.
+
+You may use the Apple Font only for the purposes described in this License or as otherwise expressly permitted by Apple in writing.

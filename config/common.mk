@@ -41,6 +41,14 @@ PRODUCT_COPY_FILES += \
 PRODUCT_COPY_FILES += \
     vendor/caosp/prebuilt/common/etc/sysconfig/pixel_2016_exclusive.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/pixel_2016_exclusive.xml
 
+# Oh My Font (SF Pro, SF Pro Rounded, New York, SF Mono, Courier Prime)
+PRODUCT_COPY_FILES += \
+    vendor/caosp/prebuilt/common/fonts/OMF-Regular.ttc:$(TARGET_COPY_OUT_PRODUCT)/fonts/OMF-Regular.ttc \
+    vendor/caosp/prebuilt/common/fonts/OMF-Italic.ttc:$(TARGET_COPY_OUT_PRODUCT)/fonts/OMF-Italic.ttc \
+    vendor/caosp/prebuilt/common/fonts/NOTICE.txt:$(TARGET_COPY_OUT_PRODUCT)/etc/fonts/omf/NOTICE.txt \
+    vendor/caosp/prebuilt/common/fonts/LICENSE-CourierPrime-OFL-1.1.txt:$(TARGET_COPY_OUT_PRODUCT)/etc/fonts/omf/LICENSE-CourierPrime-OFL-1.1.txt \
+    vendor/caosp/prebuilt/common/fonts/LICENSE-Apache-2.0.txt:$(TARGET_COPY_OUT_PRODUCT)/etc/fonts/omf/LICENSE-Apache-2.0.txt
+
 # Overlays
 PRODUCT_PACKAGES += \
     FrameworkOverlayCaosp \
